@@ -1,0 +1,76 @@
+\documentclass[tikz,border=3pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,bm}
+\usepackage[scaled=0.92]{helvet}
+\usepackage[helvet]{sfmath}
+\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{positioning,arrows.meta,calc,fit,backgrounds}
+\definecolor{cSAP}{RGB}{33,102,172}\definecolor{cPLM}{RGB}{118,42,131}
+\definecolor{cMES}{RGB}{27,120,55}\definecolor{cQMS}{RGB}{140,81,10}
+\definecolor{cCRM}{RGB}{214,96,77}\definecolor{cTW}{RGB}{178,24,43}
+\definecolor{cGr}{RGB}{88,88,88}\definecolor{cLn}{RGB}{70,70,70}\definecolor{cFr}{RGB}{150,150,150}
+\definecolor{cLay}{RGB}{31,95,168}
+\newcommand{\ftt}{\fontsize{8.4}{10}\selectfont}
+\newcommand{\ftn}{\fontsize{7.6}{9}\selectfont}
+\newcommand{\fsm}{\fontsize{6.9}{8.1}\selectfont}
+\newcommand{\fxs}{\fontsize{6.1}{7.1}\selectfont}
+\begin{document}
+\begin{tikzpicture}[font=\fsm,
+  e/.style={-{Stealth[length=1.8mm,width=1.35mm]}, line width=0.6pt, draw=cLn, rounded corners=2pt},
+  fb/.style={e, dash pattern=on 2.6pt off 1.5pt, draw=cTW},
+  src/.style={draw=#1!85!black, fill=#1!13, line width=0.5pt, rounded corners=1.5pt, minimum width=2.25cm, text width=2.15cm, align=left, inner sep=2.2pt},
+  mod/.style={draw=cLay!85!black, fill=white, line width=0.6pt, rounded corners=2pt, text width=#1, align=left, inner sep=3pt},
+  hd/.style={font=\ftn\bfseries, text=cLay!85!black},
+  note/.style={font=\fxs, text=cGr, align=left},
+  lane/.style={rounded corners=4pt, line width=0.5pt, draw=cFr, fill=#1},
+  ltitle/.style={font=\ftt\bfseries, anchor=north west, inner sep=1pt, text=cGr}]
+% ---------------------------------------------------------------- lanes
+\draw[lane=white] (0,0) rectangle (3.05,8.2);
+\node[ltitle] at (0.12,8.1) {Enterprise systems};
+\draw[lane=cLay!3] (3.35,0) rectangle (13.55,8.2);
+\node[ltitle, text=cLay!85!black] at (3.47,8.1) {Integration and tracing layer};
+\draw[lane=white] (13.85,0) rectangle (17.3,8.2);
+\node[ltitle] at (13.97,8.1) {Decisions};
+% ---------------------------------------------------------------- sources
+\node[src=cSAP, anchor=north west] (erp) at (0.4,7.45) {{\ftn\bfseries ERP (SAP)}\\lot master, quantities, goods issue};
+\node[src=cPLM, below=0.22 of erp] (plm) {{\ftn\bfseries PLM}\\recipe revisions, effectivity};
+\node[src=cMES, below=0.22 of plm] (mes) {{\ftn\bfseries MES}\\part records, typed or scanned lot references, rework};
+\node[src=cQMS, below=0.22 of mes] (qms) {{\ftn\bfseries QMS / LIMS}\\gauge and test results};
+\node[src=cCRM, below=0.22 of qms] (crm) {{\ftn\bfseries CRM}\\complaints, customer returns};
+% ---------------------------------------------------------------- ingestion and identity resolution
+\node[mod=2.85cm, anchor=north west] (ing) at (3.6,7.45) {{\ftn\bfseries\color{cLay!85!black}1\; Ingestion}\\declarative mappings: source field $\to$ ISA-95 class and relation, validity interval};
+\node[mod=2.85cm, below=0.35 of ing] (idr) {{\ftn\bfseries\color{cLay!85!black}2\; Identity resolution}\\Fellegi--Sunter evidence per key; stream-persistence decoding of each consumption stream (Algorithm 1); quantity and conflict flags};
+\node[note, below=0.12 of idr, text width=2.85cm] (idrn) {at 30\% key corruption: 2 missed affected parts per history (607 with Fellegi--Sunter)};
+% ---------------------------------------------------------------- store
+\node[mod=2.85cm, anchor=north west] (sto) at (6.95,7.45) {{\ftn\bfseries\color{cLay!85!black}3\; Temporal genealogy store}\\ISA-95 entities and typed, time-stamped edges (SQLite)\\[2pt]
+Q1 context of a part\\Q2 forward containment\\Q3 backward trace\\Q4 evidence set of a query};
+\node[note, below=0.1 of sto, text width=2.85cm] (ston) {ingest $<$0.5\,s; Q1--Q3 median 0.01--0.03\,ms, also for 120\,000 parts};
+\node[mod=2.85cm, below=0.5 of ston] (aas) {{\ftn\bfseries\color{cLay!85!black}4\; AAS export}\\one submodel per lot and consumable instance, validated against the official JSON schema (598 of 598 valid)};
+% ---------------------------------------------------------------- twin and tracing
+\node[mod=2.75cm, anchor=north west] (twn) at (10.45,7.45) {{\ftn\bfseries\color{cLay!85!black}5\; Digital twin}\\RO and HF channels, residual filter, validated checkpoints $\to$ studentised residuals $r_{ik}$};
+\node[mod=2.75cm, below=0.35 of twn] (trc) {{\ftn\bfseries\color{cLay!85!black}6\; Tracing service}\\closed-form Bayes factors with onset profiling, contrast and fault signatures; temperature $\varpi$, conformal set $\Gamma^{\alpha}_q$, abstain threshold $\zeta$};
+\node[mod=2.75cm, below=0.35 of trc] (cal) {{\ftn\bfseries\color{cLay!85!black}7\; Calibration store}\\closed investigations with confirmed cause; refit of $\varpi$, $\hat s$, $\zeta$};
+% ---------------------------------------------------------------- decisions
+\node[src=cTW, anchor=north west, text width=2.9cm, minimum width=3.0cm] (trg) at (14.15,7.45) {{\ftn\bfseries Triggers}\\complaint, run of nonconforming parts, monitoring alarm};
+\node[src=cGr, below=0.35 of trg, text width=2.9cm, minimum width=3.0cm] (con) {{\ftn\bfseries Containment}\\affected parts of a suspect lot, tool or consumable; recall scope};
+\node[src=cGr, below=0.25 of con, text width=2.9cm, minimum width=3.0cm] (rca) {{\ftn\bfseries Root-cause analysis}\\candidate set ordered by probability, or ``no assignable cause''; supplier-lot claim};
+\node[src=cGr, below=0.25 of rca, text width=2.9cm, minimum width=3.0cm] (ver) {{\ftn\bfseries Verification}\\inspection or test of the set members; confirmed cause};
+% ---------------------------------------------------------------- arrows
+\foreach \s in {erp,plm,mes,qms,crm} \draw[e] (\s.east) -- ++(0.18,0) |- (ing.west);
+\draw[e] (ing.south) -- (idr.north);
+\draw[e] (idr.east) -- ++(0.12,0) |- ([yshift=4mm]sto.west);
+\draw[e] (ing.east) -- ([yshift=-0.0mm]ing.east -| sto.west);
+\draw[e] (sto.south) ++(0,-0.8) -- (aas.north);
+\draw[e] (sto.east |- twn.west) -- (twn.west);
+\draw[e] (twn.south) -- (trc.north);
+\draw[e] ([yshift=-8mm]sto.east) -- node[below, note, pos=0.5] {Q4} ([yshift=-8mm]sto.east -| trc.west) ;
+\draw[e] (trg.west) -- ++(-0.15,0) |- ([yshift=3mm]trc.east);
+\draw[e] ([xshift=9mm]sto.north) |- (13.72,7.68) |- (con.west);
+\node[note, anchor=south] at (12.0,7.66) {Q2 containment sets};
+\draw[e] ([yshift=-3mm]trc.east) -- ++(0.2,0) |- (rca.west);
+\draw[e] (rca.south) -- (ver.north);
+\draw[fb] (ver.west) -- (ver.west -| cal.east);
+\draw[fb] (cal.north) -- (trc.south);
+\node[note, anchor=south west] at (3.5,0.12) {Solid: data flow; dashed: feedback of confirmed causes. Numbers from the implemented layer.};
+\end{tikzpicture}
+\end{document}

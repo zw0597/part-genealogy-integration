@@ -11,12 +11,14 @@ The repository contains
 |---|---|---|
 | Temporal genealogy graph, native-schema ingestion, AAS export, containment queries | `code/genealogy_store.py` | `code/results/supp23/C23_*` |
 | Identity resolution (Fellegi–Sunter + stream decoding with lot returns) | `code/linkage.py`, `linkage_ret.py`, `linkage9.py`, `linkage_stress.py`, `linkage_real.py`, `linkage_amb.py` | `code/results/exp4_linkage.json`, `supp7`, `supp9`, `supp19`–`supp23` |
+| Sequence-aware linkage baselines (forward fill, window vote) and common candidate pool for tracing | `code/linkage_seq.py`, `paperB_supplement24.py`, `summ24.py` | `code/results/supp24/`, `supp24_summary.json` |
 | Twin residuals and Bayes-factor tracing | `code/tracing.py`, `tracing_alarm.py`, `tracing_bb.py`, `tracing_p10.py`, `tracing_real.py`, `tracing_cal.py`, `tracing_trig.py`, `tracing_amb.py`, `twin_ops.py` | `code/results/supp2`, `supp4`, `supp7`, `supp9`, `supp10`, `supp19`–`supp23` |
 | Calibration, conformal candidate sets, abstention | `code/summ21.py`, `summ22.py`, `summ23.py` | `code/results/supp21_summary.json`, `supp22_summary.json`, `supp23_summary.json` |
 | Simulation testbed (spinning line, HF model, reduced-order channel) | `code/line_sim.py`, `hf_model.py`, `rom.py`, `gen_lines9.py`, `gen_lines22.py` | `code/data/` |
 | Third-party FE model (DDACS deep drawing) | `code/ddacs/` | `code/results/supp9/D9_ddacs.json` |
 | Measured records (tablet batches, CMP wafers) | `code/pharma/pharma_release.py`, `code/cmp/cmp_release.py` | see above |
-| Tables and figures of the paper | `code/tables_paperB19.py`, `tables_paperB21.py`, `tables_paperB22.py`, `tables_paperB23.py`, `figures_paperB.py`, `figures_paperB19.py` | |
+| Tables and figures of the paper | `code/tables_paperB19.py`, `tables_paperB21.py`, `tables_paperB22.py`, `tables_paperB23.py`, `tables_paperB24.py`, `figures_paperB.py`, `figures_paperB19.py` | |
+| Architecture figure (TikZ) | `figures/fig1_arch.tex` | |
 
 Every evaluation study was fixed in a dated protocol file before its runs (`code/SUPPLEMENT_PROTOCOL_*.md`); the table
 "Evaluation studies" of the paper maps the studies to these files. All results, including unfavourable ones, are reported.
@@ -51,8 +53,9 @@ python gen_lines22.py && python paperB_supplement22.py   # multi-line calibratio
 python paperB_supplement23.py      # investigation triggers, return-penalty grid
 PSI_R=12 python paperB_supplement23b.py   # ambiguous records with the selected return penalty
 PSI_R=12 python genealogy_store.py        # integration layer, AAS export, end-to-end containment
-python summ21.py; python summ22.py; python summ23.py; python summ23b.py
-python tables_paperB19.py; python tables_paperB21.py; python tables_paperB22.py; python tables_paperB23.py
+python paperB_supplement24.py      # sequence-aware linkage baselines
+python summ21.py; python summ22.py; python summ23.py; python summ23b.py; python summ24.py
+python tables_paperB19.py; python tables_paperB21.py; python tables_paperB22.py; python tables_paperB23.py; python tables_paperB24.py
 ```
 
 The code base is shared with a companion study on calibrated quality release; files specific to that study are not
