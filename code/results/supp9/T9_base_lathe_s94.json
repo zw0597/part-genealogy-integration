@@ -1,0 +1,265 @@
+{
+ "part": "T9",
+ "line": "base",
+ "type": "lathe",
+ "stream_seed": 94,
+ "scen": [
+  {
+   "type": "lathe",
+   "rep": 0,
+   "onset": 3287,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 1,
+   "onset": 8301,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 2,
+   "onset": 2498,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 3,
+   "onset": 4706,
+   "false_alarms_before": 0,
+   "detected": true,
+   "alarm": 6800,
+   "delay": 2094,
+   "Hq0": {
+    "ckpt": 5000,
+    "ckpt_after_onset": true,
+    "ranks": {
+     "Raw-quality BF": 2,
+     "Black-box residual BF (GBM)": 7,
+     "Twin-residual BF (isotropic)": 8,
+     "Twin-residual BF (isotropic, contrast)": 8,
+     "Ours": 4
+    },
+    "p_top": {
+     "Ours": 0.4994921015123284,
+     "Twin-residual BF (isotropic)": 0.5
+    },
+    "top_true": {
+     "Ours": false,
+     "Twin-residual BF (isotropic)": false
+    }
+   },
+   "Hq300": {
+    "ckpt": 5000,
+    "ckpt_after_onset": true,
+    "ranks": {
+     "Raw-quality BF": 2,
+     "Black-box residual BF (GBM)": 8,
+     "Twin-residual BF (isotropic)": 6,
+     "Twin-residual BF (isotropic, contrast)": 10,
+     "Ours": 6
+    },
+    "p_top": {
+     "Ours": 1.0,
+     "Twin-residual BF (isotropic)": 0.5
+    },
+    "top_true": {
+     "Ours": false,
+     "Twin-residual BF (isotropic)": false
+    }
+   }
+  },
+  {
+   "type": "lathe",
+   "rep": 4,
+   "onset": 7787,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 5,
+   "onset": 7968,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 6,
+   "onset": 5792,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 7,
+   "onset": 6655,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 8,
+   "onset": 3703,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 9,
+   "onset": 8617,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 10,
+   "onset": 6977,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 11,
+   "onset": 7362,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 12,
+   "onset": 4757,
+   "false_alarms_before": 0,
+   "detected": true,
+   "alarm": 6800,
+   "delay": 2043,
+   "Hq0": {
+    "ckpt": 5000,
+    "ckpt_after_onset": true,
+    "ranks": {
+     "Raw-quality BF": 2,
+     "Black-box residual BF (GBM)": 5,
+     "Twin-residual BF (isotropic)": 6,
+     "Twin-residual BF (isotropic, contrast)": 8,
+     "Ours": 4
+    },
+    "p_top": {
+     "Ours": 0.5,
+     "Twin-residual BF (isotropic)": 0.5
+    },
+    "top_true": {
+     "Ours": false,
+     "Twin-residual BF (isotropic)": false
+    }
+   },
+   "Hq300": {
+    "ckpt": 5000,
+    "ckpt_after_onset": true,
+    "ranks": {
+     "Raw-quality BF": 2,
+     "Black-box residual BF (GBM)": 6,
+     "Twin-residual BF (isotropic)": 6,
+     "Twin-residual BF (isotropic, contrast)": 9,
+     "Ours": 4
+    },
+    "p_top": {
+     "Ours": 1.0,
+     "Twin-residual BF (isotropic)": 0.5
+    },
+    "top_true": {
+     "Ours": false,
+     "Twin-residual BF (isotropic)": false
+    }
+   }
+  },
+  {
+   "type": "lathe",
+   "rep": 13,
+   "onset": 2934,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 14,
+   "onset": 7607,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 15,
+   "onset": 4361,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 16,
+   "onset": 2475,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 17,
+   "onset": 5433,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 18,
+   "onset": 7492,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 19,
+   "onset": 7986,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 20,
+   "onset": 7294,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 21,
+   "onset": 3228,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 22,
+   "onset": 5973,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 23,
+   "onset": 8622,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 24,
+   "onset": 5414,
+   "false_alarms_before": 0,
+   "detected": false
+  }
+ ],
+ "task": "T9_base_lathe_s94",
+ "wall_s": 606.8437850420014
+}

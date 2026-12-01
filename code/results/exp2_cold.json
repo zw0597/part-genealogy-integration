@@ -1,0 +1,128 @@
+[
+ {
+  "name": "RO-only",
+  "ntr": 40,
+  "seed": 11,
+  "m": {
+   "cost": 0.5393,
+   "FA": 0,
+   "FR": 0,
+   "hold": 35.86,
+   "esc": 0.0,
+   "dec_yield": 0.0,
+   "miscov": 2.45
+  }
+ },
+ {
+  "name": "VoI+",
+  "ntr": 40,
+  "seed": 11,
+  "m": {
+   "cost": 0.3291,
+   "FA": 0,
+   "FR": 0,
+   "hold": 21.83,
+   "esc": 0.12,
+   "dec_yield": 78.6,
+   "miscov": 2.41
+  }
+ },
+ {
+  "name": "VoI",
+  "ntr": 40,
+  "seed": 11,
+  "m": {
+   "cost": 0.4303,
+   "FA": 0,
+   "FR": 0,
+   "hold": 28.06,
+   "esc": 2.71,
+   "dec_yield": 90.9,
+   "miscov": 2.54
+  }
+ },
+ {
+  "name": "RO-only",
+  "ntr": 40,
+  "seed": 12,
+  "m": {
+   "cost": 0.5374,
+   "FA": 0,
+   "FR": 0,
+   "hold": 35.71,
+   "esc": 0.0,
+   "dec_yield": 0.0,
+   "miscov": 2.47
+  }
+ },
+ {
+  "name": "VoI+",
+  "ntr": 40,
+  "seed": 12,
+  "m": {
+   "cost": 0.3256,
+   "FA": 0,
+   "FR": 0,
+   "hold": 21.56,
+   "esc": 0.14,
+   "dec_yield": 75.0,
+   "miscov": 2.47
+  }
+ },
+ {
+  "name": "VoI",
+  "ntr": 40,
+  "seed": 12,
+  "m": {
+   "cost": 0.3018,
+   "FA": 0,
+   "FR": 0,
+   "hold": 19.64,
+   "esc": 1.84,
+   "dec_yield": 91.2,
+   "miscov": 2.52
+  }
+ },
+ {
+  "name": "RO-only",
+  "ntr": 40,
+  "seed": 13,
+  "m": {
+   "cost": 0.6128,
+   "FA": 0,
+   "FR": 0,
+   "hold": 40.76,
+   "esc": 0.0,
+   "dec_yield": 0.0,
+   "miscov": 2.41
+  }
+ },
+ {
+  "name": "VoI+",
+  "ntr": 40,
+  "seed": 13,
+  "m": {
+   "cost": 0.3104,
+   "FA": 0,
+   "FR": 0,
+   "hold": 20.57,
+   "esc": 0.12,
+   "dec_yield": 71.4,
+   "miscov": 2.37
+  }
+ },
+ {
+  "name": "VoI",
+  "ntr": 40,
+  "seed": 13,
+  "m": {
+   "cost": 0.5422,
+   "FA": 0,
+   "FR": 1,
+   "hold": 35.8,
+   "esc": 1.12,
+   "dec_yield": 78.6,
+   "miscov": 2.46
+  }
+ }
+]

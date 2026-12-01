@@ -1,0 +1,465 @@
+{
+ "part": "T9",
+ "line": "base",
+ "type": "tool",
+ "stream_seed": 93,
+ "scen": [
+  {
+   "type": "tool",
+   "rep": 0,
+   "onset": 5736,
+   "false_alarms_before": 0,
+   "detected": true,
+   "alarm": 6000,
+   "delay": 264,
+   "Hq0": {
+    "ckpt": 5000,
+    "ckpt_after_onset": false,
+    "ranks": {
+     "Raw-quality BF": 41,
+     "Black-box residual BF (GBM)": 8,
+     "Twin-residual BF (isotropic)": 2,
+     "Twin-residual BF (isotropic, contrast)": 2,
+     "Ours": 1
+    },
+    "p_top": {
+     "Ours": 0.5,
+     "Twin-residual BF (isotropic)": 1.0
+    },
+    "top_true": {
+     "Ours": true,
+     "Twin-residual BF (isotropic)": false
+    }
+   },
+   "Hq300": {
+    "ckpt": 5000,
+    "ckpt_after_onset": false,
+    "ranks": {
+     "Raw-quality BF": 44,
+     "Black-box residual BF (GBM)": 5,
+     "Twin-residual BF (isotropic)": 5,
+     "Twin-residual BF (isotropic, contrast)": 3,
+     "Ours": 2
+    },
+    "p_top": {
+     "Ours": 0.9999999999878028,
+     "Twin-residual BF (isotropic)": 1.0
+    },
+    "top_true": {
+     "Ours": false,
+     "Twin-residual BF (isotropic)": false
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "rep": 1,
+   "onset": 5672,
+   "false_alarms_before": 0,
+   "detected": true,
+   "alarm": 8200,
+   "delay": 2528,
+   "Hq0": {
+    "ckpt": 7000,
+    "ckpt_after_onset": true,
+    "ranks": {
+     "Raw-quality BF": 16,
+     "Black-box residual BF (GBM)": 4,
+     "Twin-residual BF (isotropic)": 19,
+     "Twin-residual BF (isotropic, contrast)": 17,
+     "Ours": 17
+    },
+    "p_top": {
+     "Ours": 0.5994294703438808,
+     "Twin-residual BF (isotropic)": 0.9999977462779354
+    },
+    "top_true": {
+     "Ours": false,
+     "Twin-residual BF (isotropic)": false
+    }
+   },
+   "Hq300": {
+    "ckpt": 7000,
+    "ckpt_after_onset": true,
+    "ranks": {
+     "Raw-quality BF": 16,
+     "Black-box residual BF (GBM)": 4,
+     "Twin-residual BF (isotropic)": 22,
+     "Twin-residual BF (isotropic, contrast)": 17,
+     "Ours": 17
+    },
+    "p_top": {
+     "Ours": 0.8880917418639867,
+     "Twin-residual BF (isotropic)": 0.9207113837296608
+    },
+    "top_true": {
+     "Ours": false,
+     "Twin-residual BF (isotropic)": false
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "rep": 2,
+   "onset": 549,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "tool",
+   "rep": 3,
+   "onset": 2987,
+   "false_alarms_before": 0,
+   "detected": true,
+   "alarm": 11900,
+   "delay": 8913,
+   "Hq0": {
+    "ckpt": 10000,
+    "ckpt_after_onset": true,
+    "ranks": {
+     "Raw-quality BF": 79,
+     "Black-box residual BF (GBM)": 46,
+     "Twin-residual BF (isotropic)": 23,
+     "Twin-residual BF (isotropic, contrast)": 17,
+     "Ours": 17
+    },
+    "p_top": {
+     "Ours": 0.5,
+     "Twin-residual BF (isotropic)": 0.5
+    },
+    "top_true": {
+     "Ours": false,
+     "Twin-residual BF (isotropic)": false
+    }
+   },
+   "Hq300": {
+    "ckpt": 10000,
+    "ckpt_after_onset": true,
+    "ranks": {
+     "Raw-quality BF": 80,
+     "Black-box residual BF (GBM)": 47,
+     "Twin-residual BF (isotropic)": 24,
+     "Twin-residual BF (isotropic, contrast)": 19,
+     "Ours": 19
+    },
+    "p_top": {
+     "Ours": 0.5,
+     "Twin-residual BF (isotropic)": 0.5
+    },
+    "top_true": {
+     "Ours": false,
+     "Twin-residual BF (isotropic)": false
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "rep": 4,
+   "onset": 661,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "tool",
+   "rep": 5,
+   "onset": 10534,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "tool",
+   "rep": 6,
+   "onset": 913,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "tool",
+   "rep": 7,
+   "onset": 10136,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "tool",
+   "rep": 8,
+   "onset": 513,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "tool",
+   "rep": 9,
+   "onset": 8144,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "tool",
+   "rep": 10,
+   "onset": 10586,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "tool",
+   "rep": 11,
+   "onset": 785,
+   "false_alarms_before": 0,
+   "detected": true,
+   "alarm": 11900,
+   "delay": 11115,
+   "Hq0": {
+    "ckpt": 10000,
+    "ckpt_after_onset": true,
+    "ranks": {
+     "Raw-quality BF": 10,
+     "Black-box residual BF (GBM)": 24,
+     "Twin-residual BF (isotropic)": 23,
+     "Twin-residual BF (isotropic, contrast)": 17,
+     "Ours": 17
+    },
+    "p_top": {
+     "Ours": 0.5,
+     "Twin-residual BF (isotropic)": 0.5
+    },
+    "top_true": {
+     "Ours": false,
+     "Twin-residual BF (isotropic)": false
+    }
+   },
+   "Hq300": {
+    "ckpt": 10000,
+    "ckpt_after_onset": true,
+    "ranks": {
+     "Raw-quality BF": 10,
+     "Black-box residual BF (GBM)": 25,
+     "Twin-residual BF (isotropic)": 24,
+     "Twin-residual BF (isotropic, contrast)": 18,
+     "Ours": 18
+    },
+    "p_top": {
+     "Ours": 0.5,
+     "Twin-residual BF (isotropic)": 0.5
+    },
+    "top_true": {
+     "Ours": false,
+     "Twin-residual BF (isotropic)": false
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "rep": 12,
+   "onset": 3307,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "tool",
+   "rep": 13,
+   "onset": 8160,
+   "false_alarms_before": 1,
+   "detected": false
+  },
+  {
+   "type": "tool",
+   "rep": 14,
+   "onset": 10282,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "tool",
+   "rep": 15,
+   "onset": 10710,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "tool",
+   "rep": 16,
+   "onset": 1085,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "tool",
+   "rep": 17,
+   "onset": 5704,
+   "false_alarms_before": 0,
+   "detected": true,
+   "alarm": 5900,
+   "delay": 196,
+   "Hq0": {
+    "ckpt": 4000,
+    "ckpt_after_onset": false,
+    "ranks": {
+     "Raw-quality BF": 7,
+     "Black-box residual BF (GBM)": 10,
+     "Twin-residual BF (isotropic)": 12,
+     "Twin-residual BF (isotropic, contrast)": 3,
+     "Ours": 1
+    },
+    "p_top": {
+     "Ours": 0.999999997251776,
+     "Twin-residual BF (isotropic)": 1.0
+    },
+    "top_true": {
+     "Ours": true,
+     "Twin-residual BF (isotropic)": false
+    }
+   },
+   "Hq300": {
+    "ckpt": 4000,
+    "ckpt_after_onset": false,
+    "ranks": {
+     "Raw-quality BF": 7,
+     "Black-box residual BF (GBM)": 9,
+     "Twin-residual BF (isotropic)": 14,
+     "Twin-residual BF (isotropic, contrast)": 2,
+     "Ours": 1
+    },
+    "p_top": {
+     "Ours": 0.9999999999999771,
+     "Twin-residual BF (isotropic)": 1.0
+    },
+    "top_true": {
+     "Ours": true,
+     "Twin-residual BF (isotropic)": false
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "rep": 18,
+   "onset": 10796,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "tool",
+   "rep": 19,
+   "onset": 8172,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "tool",
+   "rep": 20,
+   "onset": 5378,
+   "false_alarms_before": 0,
+   "detected": true,
+   "alarm": 6000,
+   "delay": 622,
+   "Hq0": {
+    "ckpt": 5000,
+    "ckpt_after_onset": false,
+    "ranks": {
+     "Raw-quality BF": 43,
+     "Black-box residual BF (GBM)": 4,
+     "Twin-residual BF (isotropic)": 1,
+     "Twin-residual BF (isotropic, contrast)": 2,
+     "Ours": 1
+    },
+    "p_top": {
+     "Ours": 0.5,
+     "Twin-residual BF (isotropic)": 0.5
+    },
+    "top_true": {
+     "Ours": true,
+     "Twin-residual BF (isotropic)": true
+    }
+   },
+   "Hq300": {
+    "ckpt": 5000,
+    "ckpt_after_onset": false,
+    "ranks": {
+     "Raw-quality BF": 45,
+     "Black-box residual BF (GBM)": 3,
+     "Twin-residual BF (isotropic)": 1,
+     "Twin-residual BF (isotropic, contrast)": 2,
+     "Ours": 1
+    },
+    "p_top": {
+     "Ours": 0.5,
+     "Twin-residual BF (isotropic)": 0.5
+    },
+    "top_true": {
+     "Ours": true,
+     "Twin-residual BF (isotropic)": true
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "rep": 21,
+   "onset": 7852,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "tool",
+   "rep": 22,
+   "onset": 10582,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "tool",
+   "rep": 23,
+   "onset": 10168,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "tool",
+   "rep": 24,
+   "onset": 5486,
+   "false_alarms_before": 0,
+   "detected": true,
+   "alarm": 5800,
+   "delay": 314,
+   "Hq0": {
+    "ckpt": 4000,
+    "ckpt_after_onset": false,
+    "ranks": {
+     "Raw-quality BF": 7,
+     "Black-box residual BF (GBM)": 9,
+     "Twin-residual BF (isotropic)": 15,
+     "Twin-residual BF (isotropic, contrast)": 2,
+     "Ours": 1
+    },
+    "p_top": {
+     "Ours": 0.9999403937666015,
+     "Twin-residual BF (isotropic)": 1.0
+    },
+    "top_true": {
+     "Ours": true,
+     "Twin-residual BF (isotropic)": false
+    }
+   },
+   "Hq300": {
+    "ckpt": 4000,
+    "ckpt_after_onset": false,
+    "ranks": {
+     "Raw-quality BF": 7,
+     "Black-box residual BF (GBM)": 9,
+     "Twin-residual BF (isotropic)": 11,
+     "Twin-residual BF (isotropic, contrast)": 2,
+     "Ours": 1
+    },
+    "p_top": {
+     "Ours": 0.9999955678344471,
+     "Twin-residual BF (isotropic)": 1.0
+    },
+    "top_true": {
+     "Ours": true,
+     "Twin-residual BF (isotropic)": false
+    }
+   }
+  }
+ ],
+ "task": "T9_base_tool_s93",
+ "wall_s": 779.7013094589929
+}

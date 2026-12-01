@@ -1,0 +1,65 @@
+{
+ "part": "N9",
+ "line": "s73",
+ "streams": [
+  {
+   "seed": 621,
+   "alarms": [],
+   "attributions": []
+  },
+  {
+   "seed": 622,
+   "alarms": [],
+   "attributions": []
+  },
+  {
+   "seed": 623,
+   "alarms": [],
+   "attributions": []
+  },
+  {
+   "seed": 624,
+   "alarms": [],
+   "attributions": []
+  },
+  {
+   "seed": 625,
+   "alarms": [],
+   "attributions": []
+  },
+  {
+   "seed": 626,
+   "alarms": [],
+   "attributions": []
+  },
+  {
+   "seed": 627,
+   "alarms": [],
+   "attributions": []
+  },
+  {
+   "seed": 628,
+   "alarms": [],
+   "attributions": []
+  },
+  {
+   "seed": 629,
+   "alarms": [
+    11000
+   ],
+   "attributions": [
+    {
+     "Ours": 0.5,
+     "Twin-residual BF (isotropic)": 0.5
+    }
+   ]
+  },
+  {
+   "seed": 630,
+   "alarms": [],
+   "attributions": []
+  }
+ ],
+ "task": "N9_s73_621",
+ "wall_s": 214.18163120799
+}

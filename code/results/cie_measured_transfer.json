@@ -1,0 +1,650 @@
+[
+  {
+    "cap": 0.1,
+    "dataset": "TubeBEND",
+    "spec": "0.045/0.75",
+    "arm": "adaptive_ro",
+    "center": 44.69,
+    "commissioning": 80,
+    "n": 235,
+    "bad": 27.23404255319149,
+    "acc": 34.04255319148936,
+    "hold": 41.276595744680854,
+    "FA": 0,
+    "FR": 2,
+    "esc": 0.0,
+    "miscov": 3.0172413793103448,
+    "cost": 0.6617021276595745,
+    "dec_yield": 0.0
+  },
+  {
+    "cap": 0.1,
+    "dataset": "TubeBEND",
+    "spec": "0.045/0.75",
+    "arm": "filtered_ro",
+    "center": 44.69,
+    "commissioning": 80,
+    "n": 235,
+    "bad": 27.23404255319149,
+    "acc": 37.02127659574468,
+    "hold": 37.4468085106383,
+    "FA": 0,
+    "FR": 2,
+    "esc": 0.0,
+    "miscov": 2.1551724137931036,
+    "cost": 0.6042553191489362,
+    "dec_yield": 0.0
+  },
+  {
+    "cap": 0.1,
+    "dataset": "TubeBEND",
+    "spec": "0.045/0.75",
+    "arm": "voir",
+    "center": 44.69,
+    "commissioning": 80,
+    "n": 235,
+    "bad": 27.23404255319149,
+    "acc": 37.02127659574468,
+    "hold": 36.59574468085106,
+    "FA": 0,
+    "FR": 2,
+    "esc": 0.851063829787234,
+    "miscov": 2.586206896551724,
+    "cost": 0.5940425531914894,
+    "dec_yield": 100.0
+  },
+  {
+    "cap": 0.1,
+    "dataset": "TubeBEND",
+    "spec": "0.050/1.00",
+    "arm": "adaptive_ro",
+    "center": 44.69,
+    "commissioning": 80,
+    "n": 235,
+    "bad": 25.106382978723403,
+    "acc": 68.51063829787233,
+    "hold": 13.191489361702128,
+    "FA": 0,
+    "FR": 2,
+    "esc": 0.0,
+    "miscov": 3.0172413793103448,
+    "cost": 0.2404255319148936,
+    "dec_yield": 0.0
+  },
+  {
+    "cap": 0.1,
+    "dataset": "TubeBEND",
+    "spec": "0.050/1.00",
+    "arm": "filtered_ro",
+    "center": 44.69,
+    "commissioning": 80,
+    "n": 235,
+    "bad": 25.106382978723403,
+    "acc": 68.93617021276596,
+    "hold": 12.76595744680851,
+    "FA": 0,
+    "FR": 2,
+    "esc": 0.0,
+    "miscov": 2.1551724137931036,
+    "cost": 0.23404255319148937,
+    "dec_yield": 0.0
+  },
+  {
+    "cap": 0.1,
+    "dataset": "TubeBEND",
+    "spec": "0.050/1.00",
+    "arm": "voir",
+    "center": 44.69,
+    "commissioning": 80,
+    "n": 235,
+    "bad": 25.106382978723403,
+    "acc": 68.51063829787233,
+    "hold": 9.361702127659575,
+    "FA": 0,
+    "FR": 2,
+    "esc": 3.829787234042553,
+    "miscov": 2.1551724137931036,
+    "cost": 0.194468085106383,
+    "dec_yield": 100.0
+  },
+  {
+    "cap": 0.1,
+    "dataset": "TubeBEND",
+    "spec": "0.055/1.25",
+    "arm": "adaptive_ro",
+    "center": 44.69,
+    "commissioning": 80,
+    "n": 235,
+    "bad": 24.680851063829788,
+    "acc": 73.61702127659574,
+    "hold": 20.425531914893618,
+    "FA": 0,
+    "FR": 1,
+    "esc": 0.0,
+    "miscov": 3.0172413793103448,
+    "cost": 0.3276595744680851,
+    "dec_yield": 0.0
+  },
+  {
+    "cap": 0.1,
+    "dataset": "TubeBEND",
+    "spec": "0.055/1.25",
+    "arm": "filtered_ro",
+    "center": 44.69,
+    "commissioning": 80,
+    "n": 235,
+    "bad": 24.680851063829788,
+    "acc": 73.61702127659574,
+    "hold": 20.851063829787233,
+    "FA": 0,
+    "FR": 1,
+    "esc": 0.0,
+    "miscov": 2.1551724137931036,
+    "cost": 0.33404255319148934,
+    "dec_yield": 0.0
+  },
+  {
+    "cap": 0.1,
+    "dataset": "TubeBEND",
+    "spec": "0.055/1.25",
+    "arm": "voir",
+    "center": 44.69,
+    "commissioning": 80,
+    "n": 235,
+    "bad": 24.680851063829788,
+    "acc": 73.61702127659574,
+    "hold": 18.29787234042553,
+    "FA": 0,
+    "FR": 2,
+    "esc": 2.9787234042553195,
+    "miscov": 2.1551724137931036,
+    "cost": 0.32595744680851063,
+    "dec_yield": 71.42857142857143
+  },
+  {
+    "cap": 0.1,
+    "dataset": "RDDAC concave",
+    "reference": "initial",
+    "spec": "4 MAD",
+    "arm": "adaptive_ro",
+    "commissioning": 25,
+    "center": [
+      3749.0,
+      3777.0
+    ],
+    "robust_scale": [
+      2.9652,
+      1.4826
+    ],
+    "n": 3790,
+    "bad": 94.22163588390501,
+    "acc": 0.21108179419525064,
+    "rej": 0.4485488126649077,
+    "hold": 99.34036939313984,
+    "FA": 3,
+    "FR": 4,
+    "esc": 0.0,
+    "miscov": 4.990757855822551,
+    "cost": 1.5349604221635884,
+    "dec_yield": 0.0
+  },
+  {
+    "cap": 0.1,
+    "dataset": "RDDAC concave",
+    "reference": "initial",
+    "spec": "4 MAD",
+    "arm": "filtered_ro",
+    "commissioning": 25,
+    "center": [
+      3749.0,
+      3777.0
+    ],
+    "robust_scale": [
+      2.9652,
+      1.4826
+    ],
+    "n": 3790,
+    "bad": 94.22163588390501,
+    "acc": 0.23746701846965698,
+    "rej": 2.0052770448548816,
+    "hold": 97.75725593667546,
+    "FA": 4,
+    "FR": 5,
+    "esc": 0.0,
+    "miscov": 5.017163982043834,
+    "cost": 1.5257255936675462,
+    "dec_yield": 0.0
+  },
+  {
+    "cap": 0.1,
+    "dataset": "RDDAC concave",
+    "reference": "initial",
+    "spec": "4 MAD",
+    "arm": "voir",
+    "commissioning": 25,
+    "center": [
+      3749.0,
+      3777.0
+    ],
+    "robust_scale": [
+      2.9652,
+      1.4826
+    ],
+    "n": 3790,
+    "bad": 94.22163588390501,
+    "acc": 0.2638522427440633,
+    "rej": 8.54881266490765,
+    "hold": 91.18733509234829,
+    "FA": 4,
+    "FR": 6,
+    "esc": 10.0,
+    "miscov": 4.726696593609717,
+    "cost": 1.4584960422163589,
+    "dec_yield": 63.3245382585752
+  },
+  {
+    "cap": 0.1,
+    "dataset": "RDDAC concave",
+    "reference": "initial",
+    "spec": "6 MAD",
+    "arm": "adaptive_ro",
+    "commissioning": 25,
+    "center": [
+      3749.0,
+      3777.0
+    ],
+    "robust_scale": [
+      2.9652,
+      1.4826
+    ],
+    "n": 3790,
+    "bad": 56.6490765171504,
+    "acc": 1.029023746701847,
+    "rej": 0.15831134564643798,
+    "hold": 98.81266490765171,
+    "FA": 4,
+    "FR": 5,
+    "esc": 0.0,
+    "miscov": 4.990757855822551,
+    "cost": 1.54155672823219,
+    "dec_yield": 0.0
+  },
+  {
+    "cap": 0.1,
+    "dataset": "RDDAC concave",
+    "reference": "initial",
+    "spec": "6 MAD",
+    "arm": "filtered_ro",
+    "commissioning": 25,
+    "center": [
+      3749.0,
+      3777.0
+    ],
+    "robust_scale": [
+      2.9652,
+      1.4826
+    ],
+    "n": 3790,
+    "bad": 56.6490765171504,
+    "acc": 0.9498680738786279,
+    "rej": 0.6860158311345647,
+    "hold": 98.36411609498681,
+    "FA": 2,
+    "FR": 6,
+    "esc": 0.0,
+    "miscov": 5.017163982043834,
+    "cost": 1.5097625329815303,
+    "dec_yield": 0.0
+  },
+  {
+    "cap": 0.1,
+    "dataset": "RDDAC concave",
+    "reference": "initial",
+    "spec": "6 MAD",
+    "arm": "voir",
+    "commissioning": 25,
+    "center": [
+      3749.0,
+      3777.0
+    ],
+    "robust_scale": [
+      2.9652,
+      1.4826
+    ],
+    "n": 3790,
+    "bad": 56.6490765171504,
+    "acc": 4.274406332453825,
+    "rej": 4.432717678100264,
+    "hold": 91.2928759894459,
+    "FA": 2,
+    "FR": 6,
+    "esc": 10.0,
+    "miscov": 4.779508846052284,
+    "cost": 1.433693931398417,
+    "dec_yield": 70.18469656992085
+  },
+  {
+    "cap": 0.1,
+    "dataset": "RDDAC concave",
+    "reference": "initial",
+    "spec": "8 MAD",
+    "arm": "adaptive_ro",
+    "commissioning": 25,
+    "center": [
+      3749.0,
+      3777.0
+    ],
+    "robust_scale": [
+      2.9652,
+      1.4826
+    ],
+    "n": 3790,
+    "bad": 16.33245382585752,
+    "acc": 7.176781002638523,
+    "rej": 0.10554089709762532,
+    "hold": 92.71767810026385,
+    "FA": 7,
+    "FR": 4,
+    "esc": 0.0,
+    "miscov": 4.990757855822551,
+    "cost": 1.4883905013192613,
+    "dec_yield": 0.0
+  },
+  {
+    "cap": 0.1,
+    "dataset": "RDDAC concave",
+    "reference": "initial",
+    "spec": "8 MAD",
+    "arm": "filtered_ro",
+    "commissioning": 25,
+    "center": [
+      3749.0,
+      3777.0
+    ],
+    "robust_scale": [
+      2.9652,
+      1.4826
+    ],
+    "n": 3790,
+    "bad": 16.33245382585752,
+    "acc": 2.163588390501319,
+    "rej": 0.395778364116095,
+    "hold": 97.44063324538259,
+    "FA": 2,
+    "FR": 11,
+    "esc": 0.0,
+    "miscov": 5.017163982043834,
+    "cost": 1.5025065963060686,
+    "dec_yield": 0.0
+  },
+  {
+    "cap": 0.1,
+    "dataset": "RDDAC concave",
+    "reference": "initial",
+    "spec": "8 MAD",
+    "arm": "voir",
+    "commissioning": 25,
+    "center": [
+      3749.0,
+      3777.0
+    ],
+    "robust_scale": [
+      2.9652,
+      1.4826
+    ],
+    "n": 3790,
+    "bad": 16.33245382585752,
+    "acc": 9.656992084432718,
+    "rej": 0.7651715039577837,
+    "hold": 89.5778364116095,
+    "FA": 2,
+    "FR": 11,
+    "esc": 10.0,
+    "miscov": 4.8851333509374175,
+    "cost": 1.4145646437994723,
+    "dec_yield": 78.10026385224275
+  },
+  {
+    "cap": 0.1,
+    "dataset": "RDDAC convex",
+    "reference": "initial",
+    "spec": "4 MAD",
+    "arm": "adaptive_ro",
+    "commissioning": 25,
+    "center": [
+      3781.0,
+      3634.0
+    ],
+    "robust_scale": [
+      1.4826,
+      1.4826
+    ],
+    "n": 3784,
+    "bad": 94.97885835095138,
+    "acc": 0.0,
+    "rej": 9.857293868921776,
+    "hold": 90.14270613107823,
+    "FA": 0,
+    "FR": 5,
+    "esc": 0.0,
+    "miscov": 4.919333509653531,
+    "cost": 1.3587473572938689,
+    "dec_yield": 0.0
+  },
+  {
+    "cap": 0.1,
+    "dataset": "RDDAC convex",
+    "reference": "initial",
+    "spec": "4 MAD",
+    "arm": "filtered_ro",
+    "commissioning": 25,
+    "center": [
+      3781.0,
+      3634.0
+    ],
+    "robust_scale": [
+      1.4826,
+      1.4826
+    ],
+    "n": 3784,
+    "bad": 94.97885835095138,
+    "acc": 0.0,
+    "rej": 44.10676532769556,
+    "hold": 55.89323467230444,
+    "FA": 0,
+    "FR": 5,
+    "esc": 0.0,
+    "miscov": 4.892885480031738,
+    "cost": 0.8450052854122622,
+    "dec_yield": 0.0
+  },
+  {
+    "cap": 0.1,
+    "dataset": "RDDAC convex",
+    "reference": "initial",
+    "spec": "4 MAD",
+    "arm": "voir",
+    "commissioning": 25,
+    "center": [
+      3781.0,
+      3634.0
+    ],
+    "robust_scale": [
+      1.4826,
+      1.4826
+    ],
+    "n": 3784,
+    "bad": 94.97885835095138,
+    "acc": 0.0,
+    "rej": 45.45454545454545,
+    "hold": 54.54545454545455,
+    "FA": 0,
+    "FR": 5,
+    "esc": 9.43446088794926,
+    "miscov": 4.839989420788151,
+    "cost": 0.8530919661733615,
+    "dec_yield": 90.19607843137256
+  },
+  {
+    "cap": 0.1,
+    "dataset": "RDDAC convex",
+    "reference": "initial",
+    "spec": "6 MAD",
+    "arm": "adaptive_ro",
+    "commissioning": 25,
+    "center": [
+      3781.0,
+      3634.0
+    ],
+    "robust_scale": [
+      1.4826,
+      1.4826
+    ],
+    "n": 3784,
+    "bad": 90.06342494714588,
+    "acc": 0.0,
+    "rej": 6.263213530655391,
+    "hold": 93.73678646934461,
+    "FA": 0,
+    "FR": 4,
+    "esc": 0.0,
+    "miscov": 4.919333509653531,
+    "cost": 1.4113372093023255,
+    "dec_yield": 0.0
+  },
+  {
+    "cap": 0.1,
+    "dataset": "RDDAC convex",
+    "reference": "initial",
+    "spec": "6 MAD",
+    "arm": "filtered_ro",
+    "commissioning": 25,
+    "center": [
+      3781.0,
+      3634.0
+    ],
+    "robust_scale": [
+      1.4826,
+      1.4826
+    ],
+    "n": 3784,
+    "bad": 90.06342494714588,
+    "acc": 0.0,
+    "rej": 25.71353065539112,
+    "hold": 74.28646934460888,
+    "FA": 0,
+    "FR": 4,
+    "esc": 0.0,
+    "miscov": 4.892885480031738,
+    "cost": 1.1195824524312896,
+    "dec_yield": 0.0
+  },
+  {
+    "cap": 0.1,
+    "dataset": "RDDAC convex",
+    "reference": "initial",
+    "spec": "6 MAD",
+    "arm": "voir",
+    "commissioning": 25,
+    "center": [
+      3781.0,
+      3634.0
+    ],
+    "robust_scale": [
+      1.4826,
+      1.4826
+    ],
+    "n": 3784,
+    "bad": 90.06342494714588,
+    "acc": 0.0,
+    "rej": 28.884778012684993,
+    "hold": 71.11522198731501,
+    "FA": 0,
+    "FR": 4,
+    "esc": 9.989429175475687,
+    "miscov": 4.919333509653531,
+    "cost": 1.1019820295983085,
+    "dec_yield": 88.62433862433863
+  },
+  {
+    "cap": 0.1,
+    "dataset": "RDDAC convex",
+    "reference": "initial",
+    "spec": "8 MAD",
+    "arm": "adaptive_ro",
+    "commissioning": 25,
+    "center": [
+      3781.0,
+      3634.0
+    ],
+    "robust_scale": [
+      1.4826,
+      1.4826
+    ],
+    "n": 3784,
+    "bad": 86.31078224101479,
+    "acc": 0.0,
+    "rej": 2.721987315010571,
+    "hold": 97.27801268498943,
+    "FA": 0,
+    "FR": 0,
+    "esc": 0.0,
+    "miscov": 4.919333509653531,
+    "cost": 1.4591701902748415,
+    "dec_yield": 0.0
+  },
+  {
+    "cap": 0.1,
+    "dataset": "RDDAC convex",
+    "reference": "initial",
+    "spec": "8 MAD",
+    "arm": "filtered_ro",
+    "commissioning": 25,
+    "center": [
+      3781.0,
+      3634.0
+    ],
+    "robust_scale": [
+      1.4826,
+      1.4826
+    ],
+    "n": 3784,
+    "bad": 86.31078224101479,
+    "acc": 0.0,
+    "rej": 15.195560253699789,
+    "hold": 84.80443974630022,
+    "FA": 0,
+    "FR": 0,
+    "esc": 0.0,
+    "miscov": 4.892885480031738,
+    "cost": 1.2720665961945032,
+    "dec_yield": 0.0
+  },
+  {
+    "cap": 0.1,
+    "dataset": "RDDAC convex",
+    "reference": "initial",
+    "spec": "8 MAD",
+    "arm": "voir",
+    "commissioning": 25,
+    "center": [
+      3781.0,
+      3634.0
+    ],
+    "robust_scale": [
+      1.4826,
+      1.4826
+    ],
+    "n": 3784,
+    "bad": 86.31078224101479,
+    "acc": 0.0,
+    "rej": 20.37526427061311,
+    "hold": 79.6247357293869,
+    "FA": 0,
+    "FR": 0,
+    "esc": 9.989429175475687,
+    "miscov": 4.945781539275324,
+    "cost": 1.2243393234672304,
+    "dec_yield": 70.63492063492063
+  }
+]

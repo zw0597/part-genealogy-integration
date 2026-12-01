@@ -1,0 +1,1 @@
+{"part": "N", "src": "tabG", "cond": "R5", "seed": 2121, "res": {"fs": {"f1": 97.84674606038735, "part_acc": 0.9649253731343284, "conflict_ok": null}, "mono": {"f1": 88.53352286188108, "part_acc": 0.8987562189054726, "conflict_ok": null}, "ret": {"f1": 99.09973939824685, "part_acc": 0.9957711442786069, "conflict_ok": null}}, "wall_s": 16.497760250000283}

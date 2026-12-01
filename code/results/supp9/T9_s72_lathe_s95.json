@@ -1,0 +1,185 @@
+{
+ "part": "T9",
+ "line": "s72",
+ "type": "lathe",
+ "stream_seed": 95,
+ "scen": [
+  {
+   "type": "lathe",
+   "rep": 0,
+   "onset": 8344,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 1,
+   "onset": 6929,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 2,
+   "onset": 2875,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 3,
+   "onset": 4698,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 4,
+   "onset": 8674,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 5,
+   "onset": 2709,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 6,
+   "onset": 8563,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 7,
+   "onset": 5189,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 8,
+   "onset": 4678,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 9,
+   "onset": 7104,
+   "false_alarms_before": 1,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 10,
+   "onset": 3933,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 11,
+   "onset": 4025,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 12,
+   "onset": 3961,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 13,
+   "onset": 5409,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 14,
+   "onset": 5324,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 15,
+   "onset": 8619,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 16,
+   "onset": 3198,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 17,
+   "onset": 6827,
+   "false_alarms_before": 1,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 18,
+   "onset": 2061,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 19,
+   "onset": 5196,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 20,
+   "onset": 6875,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 21,
+   "onset": 8287,
+   "false_alarms_before": 1,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 22,
+   "onset": 8231,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 23,
+   "onset": 8126,
+   "false_alarms_before": 0,
+   "detected": false
+  },
+  {
+   "type": "lathe",
+   "rep": 24,
+   "onset": 4431,
+   "false_alarms_before": 0,
+   "detected": false
+  }
+ ],
+ "task": "T9_s72_lathe_s95",
+ "wall_s": 451.98742912500165
+}

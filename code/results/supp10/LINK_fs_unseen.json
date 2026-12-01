@@ -1,0 +1,210 @@
+{
+ "part": "LINK",
+ "method": "fs",
+ "mode": "unseen",
+ "link_accuracy": 0.8536666666666667,
+ "scen": [
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 3,
+    "Twin-residual BF (isotropic, contrast)": 4,
+    "Signature factor": 3
+   },
+   "member_recall": 0.8232931726907631
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 3,
+    "Signature factor": 1
+   },
+   "member_recall": 0.8421052631578947
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 3,
+    "Twin-residual BF (isotropic, contrast)": 4,
+    "Signature factor": 1
+   },
+   "member_recall": 0.8247011952191236
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 3,
+    "Twin-residual BF (isotropic, contrast)": 5,
+    "Signature factor": 2
+   },
+   "member_recall": 0.7781954887218046
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 2,
+    "Twin-residual BF (isotropic, contrast)": 8,
+    "Signature factor": 3
+   },
+   "member_recall": 0.8708333333333333
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 5,
+    "Twin-residual BF (isotropic, contrast)": 9,
+    "Signature factor": 1
+   },
+   "member_recall": 0.8672566371681416
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 2,
+    "Twin-residual BF (isotropic, contrast)": 5,
+    "Signature factor": 2
+   },
+   "member_recall": 0.8582677165354331
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 9,
+    "Twin-residual BF (isotropic, contrast)": 8,
+    "Signature factor": 4
+   },
+   "member_recall": 0.8292682926829268
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 3,
+    "Twin-residual BF (isotropic, contrast)": 5,
+    "Signature factor": 2
+   },
+   "member_recall": 0.8174904942965779
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 3,
+    "Twin-residual BF (isotropic, contrast)": 4,
+    "Signature factor": 3
+   },
+   "member_recall": 0.851063829787234
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 3,
+    "Twin-residual BF (isotropic, contrast)": 5,
+    "Signature factor": 1
+   },
+   "member_recall": 0.8853754940711462
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 3,
+    "Twin-residual BF (isotropic, contrast)": 5,
+    "Signature factor": 1
+   },
+   "member_recall": 0.8675213675213675
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 2,
+    "Twin-residual BF (isotropic, contrast)": 5,
+    "Signature factor": 1
+   },
+   "member_recall": 0.8235294117647058
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 3,
+    "Signature factor": 1
+   },
+   "member_recall": 0.8421052631578947
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 2,
+    "Twin-residual BF (isotropic, contrast)": 7,
+    "Signature factor": 2
+   },
+   "member_recall": 0.833976833976834
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 3,
+    "Twin-residual BF (isotropic, contrast)": 3,
+    "Signature factor": 1
+   },
+   "member_recall": 0.8313253012048193
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 8,
+    "Twin-residual BF (isotropic, contrast)": 8,
+    "Signature factor": 4
+   },
+   "member_recall": 0.8590909090909091
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 3,
+    "Twin-residual BF (isotropic, contrast)": 5,
+    "Signature factor": 3
+   },
+   "member_recall": 0.854251012145749
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 2,
+    "Twin-residual BF (isotropic, contrast)": 5,
+    "Signature factor": 2
+   },
+   "member_recall": 0.8809523809523809
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 7,
+    "Signature factor": 1
+   },
+   "member_recall": 0.8708333333333333
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 5,
+    "Twin-residual BF (isotropic, contrast)": 4,
+    "Signature factor": 3
+   },
+   "member_recall": 0.851063829787234
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 12,
+    "Twin-residual BF (isotropic, contrast)": 3,
+    "Signature factor": 4
+   },
+   "member_recall": 0.8390804597701149
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 3,
+    "Twin-residual BF (isotropic, contrast)": 5,
+    "Signature factor": 1
+   },
+   "member_recall": 0.8199233716475096
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 9,
+    "Twin-residual BF (isotropic, contrast)": 3,
+    "Signature factor": 1
+   },
+   "member_recall": 0.8605577689243028
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 5,
+    "Signature factor": 1
+   },
+   "member_recall": 0.8174904942965779
+  }
+ ],
+ "task": "LINK_fs_unseen",
+ "wall_s": 653.9591857909982
+}

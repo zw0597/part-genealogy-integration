@@ -1,0 +1,7 @@
+{
+ "part": "L7",
+ "stdout": "unseen_p0.1 {'Exact key join': [97.75, 89.89, 93.65], 'Rule canonicalisation': [97.76, 90.22, 93.84], 'Canonical + edit distance': [97.4, 93.69, 95.51], 'Fellegi-Sunter (EM)': [97.82, 94.94, 96.36], 'Ours (FS + genealogy constraints)': [99.96, 99.96, 99.96], '_interleaved_share': 0.0}\nunseen_p0.3 {'Exact key join': [92.08, 69.83, 79.43], 'Rule canonicalisation': [92.18, 70.85, 80.12], 'Canonical + edit distance': [91.74, 81.16, 86.13], 'Fellegi-Sunter (EM)': [93.18, 85.01, 88.91], 'Ours (FS + genealogy constraints)': [99.86, 99.86, 99.86], '_interleaved_share': 0.0}\ninterleave_q0.02 {'Exact key join': [100.0, 81.66, 89.9], 'Rule canonicalisation': [100.0, 94.33, 97.08], 'Canonical + edit distance': [99.17, 94.48, 96.77], 'Fellegi-Sunter (EM)': [99.89, 96.54, 98.18], 'Ours (FS + genealogy constraints)': [98.82, 98.82, 98.82], '_interleaved_share': 0.02}\ninterleave_q0.05 {'Exact key join': [100.0, 81.74, 89.96], 'Rule canonicalisation': [100.0, 94.48, 97.16], 'Canonical + edit distance': [99.26, 94.6, 96.87], 'Fellegi-Sunter (EM)': [99.88, 96.51, 98.16], 'Ours (FS + genealogy constraints)': [96.35, 96.35, 96.35], '_interleaved_share': 0.05}\ninterleave_q0.1 {'Exact key join': [100.0, 81.63, 89.89], 'Rule canonicalisation': [100.0, 94.39, 97.11], 'Canonical + edit distance': [99.23, 94.52, 96.82], 'Fellegi-Sunter (EM)': [99.82, 96.41, 98.08], 'Ours (FS + genealogy constraints)': [92.0, 92.0, 92.0], '_interleaved_share': 0.1}\n",
+ "returncode": 0,
+ "task": "L7_run",
+ "wall_s": 196.61967845799518
+}

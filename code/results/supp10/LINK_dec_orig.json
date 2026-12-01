@@ -1,0 +1,210 @@
+{
+ "part": "LINK",
+ "method": "dec",
+ "mode": "orig",
+ "link_accuracy": 0.9999166666666667,
+ "scen": [
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 3,
+    "Signature factor": 1
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 3,
+    "Signature factor": 1
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 3,
+    "Signature factor": 1
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 5,
+    "Signature factor": 2
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 5,
+    "Signature factor": 1
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 7,
+    "Signature factor": 1
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 2,
+    "Signature factor": 1
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 2,
+    "Twin-residual BF (isotropic, contrast)": 11,
+    "Signature factor": 11
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 5,
+    "Signature factor": 1
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 3,
+    "Signature factor": 1
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 6,
+    "Signature factor": 1
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 5,
+    "Signature factor": 1
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 5,
+    "Signature factor": 1
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 3,
+    "Signature factor": 1
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 6,
+    "Signature factor": 3
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 5,
+    "Signature factor": 1
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 1,
+    "Signature factor": 1
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 1,
+    "Signature factor": 1
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 5,
+    "Signature factor": 1
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 5,
+    "Signature factor": 1
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 3,
+    "Signature factor": 1
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 7,
+    "Twin-residual BF (isotropic, contrast)": 8,
+    "Signature factor": 8
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 5,
+    "Signature factor": 1
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 2,
+    "Twin-residual BF (isotropic, contrast)": 7,
+    "Signature factor": 2
+   },
+   "member_recall": 1.0
+  },
+  {
+   "ranks": {
+    "Twin-residual BF (isotropic)": 1,
+    "Twin-residual BF (isotropic, contrast)": 5,
+    "Signature factor": 1
+   },
+   "member_recall": 1.0
+  }
+ ],
+ "task": "LINK_dec_orig",
+ "wall_s": 654.8105862079829
+}

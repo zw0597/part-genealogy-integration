@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+code/data/line_s7*.pkl
+code/cmp/cmp_wafers.csv

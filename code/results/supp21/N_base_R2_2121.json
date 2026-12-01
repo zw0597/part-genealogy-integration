@@ -1,0 +1,1 @@
+{"part": "N", "src": "base", "cond": "R2", "seed": 2121, "res": {"fs": {"f1": 98.17562232473092, "part_acc": 0.9654166666666667, "conflict_ok": null}, "mono": {"f1": 98.40686274509804, "part_acc": 0.99975, "conflict_ok": null}, "ret": {"f1": 99.12581699346406, "part_acc": 0.99975, "conflict_ok": null}}, "wall_s": 8.770041625000886}

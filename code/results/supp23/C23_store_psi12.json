@@ -1,0 +1,289 @@
+{
+ "spinning": {
+  "name": "spinning",
+  "ingest_s": 0.4104369170090649,
+  "entities": 12084,
+  "edges": 84000,
+  "classes": {
+   "Equipment": 14,
+   "MaterialLot": 64,
+   "OperationsRecord": 12000,
+   "PersonnelClass": 3,
+   "WorkDefinition": 3
+  },
+  "mapped_fields": 7,
+  "latency": {
+   "Q1_context": {
+    "median_ms": 0.00954199640545994,
+    "p95_ms": 0.021135463612154116,
+    "n": 1000
+   },
+   "Q2_containment": {
+    "median_ms": 0.029062997782602906,
+    "p95_ms": 0.2597853992483577,
+    "n": 1000
+   },
+   "Q3_backward": {
+    "median_ms": 0.03158398612868041,
+    "p95_ms": 0.041447224793955656,
+    "n": 1000
+   },
+   "Q4_evidence": {
+    "median_ms": 5.328291488694958,
+    "p95_ms": 28.962868757662378,
+    "n": 300
+   }
+  },
+  "aas": {
+   "n_shells": 78,
+   "n_submodels": 78,
+   "n_errors": 0,
+   "first_errors": [],
+   "schema_title": "IDTA-01001-3-2 AAS JSON Schema"
+  }
+ },
+ "tablets": {
+  "name": "tablets",
+  "ingest_s": 0.03836183299426921,
+  "entities": 1330,
+  "edges": 6030,
+  "classes": {
+   "MaterialDefinition": 30,
+   "MaterialLot": 295,
+   "OperationsRecord": 1005
+  },
+  "mapped_fields": 52,
+  "latency": {
+   "Q1_context": {
+    "median_ms": 0.004250003257766366,
+    "p95_ms": 0.005832989700138569,
+    "n": 1000
+   },
+   "Q2_containment": {
+    "median_ms": 0.002042012056335807,
+    "p95_ms": 0.006044062320142983,
+    "n": 1000
+   },
+   "Q3_backward": {
+    "median_ms": 0.013416007277555764,
+    "p95_ms": 0.015958008589223027,
+    "n": 1000
+   },
+   "Q4_evidence": {
+    "median_ms": 0.2304585068486631,
+    "p95_ms": 0.935090210987255,
+    "n": 300
+   }
+  },
+  "aas": {
+   "n_shells": 295,
+   "n_submodels": 295,
+   "n_errors": 0,
+   "first_errors": [],
+   "schema_title": "IDTA-01001-3-2 AAS JSON Schema"
+  }
+ },
+ "cmp": {
+  "name": "cmp",
+  "ingest_s": 0.05348299999604933,
+  "entities": 2658,
+  "edges": 12165,
+  "classes": {
+   "Equipment": 225,
+   "OperationsRecord": 2433
+  },
+  "mapped_fields": 5,
+  "latency": {
+   "Q1_context": {
+    "median_ms": 0.005624984623864293,
+    "p95_ms": 0.0075830030255019665,
+    "n": 1000
+   },
+   "Q2_containment": {
+    "median_ms": 0.03737500810530037,
+    "p95_ms": 0.1911749990540556,
+    "n": 1000
+   },
+   "Q3_backward": {
+    "median_ms": 0.014749995898455381,
+    "p95_ms": 0.02446520520607009,
+    "n": 1000
+   },
+   "Q4_evidence": {
+    "median_ms": 0.7076039910316467,
+    "p95_ms": 3.0502520938171083,
+    "n": 300
+   }
+  },
+  "aas": {
+   "n_shells": 225,
+   "n_submodels": 225,
+   "n_errors": 0,
+   "first_errors": [],
+   "schema_title": "IDTA-01001-3-2 AAS JSON Schema"
+  }
+ },
+ "spinning_x10": {
+  "name": "spinning_x10",
+  "ingest_s": 6.147306124999886,
+  "entities": 120840,
+  "edges": 840000,
+  "classes": {
+   "Equipment": 140,
+   "MaterialLot": 640,
+   "OperationsRecord": 120000,
+   "PersonnelClass": 30,
+   "WorkDefinition": 30
+  },
+  "latency": {
+   "Q1_context": {
+    "median_ms": 0.011041993275284767,
+    "p95_ms": 0.014999997802078724,
+    "n": 1000
+   },
+   "Q2_containment": {
+    "median_ms": 0.025084009394049644,
+    "p95_ms": 0.20796008757315576,
+    "n": 1000
+   },
+   "Q3_backward": {
+    "median_ms": 0.02316599420737475,
+    "p95_ms": 0.028043088968843218,
+    "n": 1000
+   },
+   "Q4_evidence": {
+    "median_ms": 2.3452504974557087,
+    "p95_ms": 57.47818475938402,
+    "n": 300
+   }
+  }
+ },
+ "e2e": {
+  "orig_p0.3_s2121": {
+   "link_s": 5.859562833997188,
+   "fs": {
+    "precision": 99.81569550406786,
+    "recall": 94.70779006436226,
+    "missed_parts": 623,
+    "wrong_parts": 22,
+    "min_recall": 87.8048780487805,
+    "load_s": 0.5330487910250667,
+    "all_containment_queries_s": 0.011344790982548147
+   },
+   "ret": {
+    "precision": 99.94390637610977,
+    "recall": 99.98261033572237,
+    "missed_parts": 2,
+    "wrong_parts": 2,
+    "min_recall": 99.54545454545455,
+    "load_s": 0.7885414579941425,
+    "all_containment_queries_s": 0.00826691699330695
+   }
+  },
+  "orig_p0.3_s2122": {
+   "link_s": 7.643112499994459,
+   "fs": {
+    "precision": 99.89146196649918,
+    "recall": 94.8690172468508,
+    "missed_parts": 611,
+    "wrong_parts": 13,
+    "min_recall": 90.2439024390244,
+    "load_s": 0.7377472919761203,
+    "all_containment_queries_s": 0.008258042013039812
+   },
+   "ret": {
+    "precision": 99.9921568627451,
+    "recall": 99.99236641221374,
+    "missed_parts": 1,
+    "wrong_parts": 1,
+    "min_recall": 99.61832061068702,
+    "load_s": 0.7101871249906253,
+    "all_containment_queries_s": 0.016090541990706697
+   }
+  },
+  "orig_p0.3_s2123": {
+   "link_s": 5.10961962500005,
+   "fs": {
+    "precision": 99.81325330138452,
+    "recall": 95.19439907157168,
+    "missed_parts": 588,
+    "wrong_parts": 22,
+    "min_recall": 91.07142857142857,
+    "load_s": 0.5823107920004986,
+    "all_containment_queries_s": 0.02929008300998248
+   },
+   "ret": {
+    "precision": 99.96752735266396,
+    "recall": 99.96838330658433,
+    "missed_parts": 4,
+    "wrong_parts": 4,
+    "min_recall": 99.581589958159,
+    "load_s": 0.8582150420115795,
+    "all_containment_queries_s": 0.00871116598136723
+   }
+  },
+  "RX_s2121": {
+   "link_s": 7.49741704200278,
+   "fs": {
+    "precision": 99.83353540816688,
+    "recall": 96.52423054626209,
+    "missed_parts": 427,
+    "wrong_parts": 20,
+    "min_recall": 92.67241379310344,
+    "load_s": 0.7798988329886924,
+    "all_containment_queries_s": 0.007917874987469986
+   },
+   "ret": {
+    "precision": 99.63254575957143,
+    "recall": 99.64123034599517,
+    "missed_parts": 44,
+    "wrong_parts": 44,
+    "min_recall": 98.38056680161942,
+    "load_s": 0.6287107079988346,
+    "all_containment_queries_s": 0.008286458993097767
+   }
+  },
+  "RX_s2122": {
+   "link_s": 5.090138041996397,
+   "fs": {
+    "precision": 99.85833372893964,
+    "recall": 96.49907963708597,
+    "missed_parts": 418,
+    "wrong_parts": 17,
+    "min_recall": 93.01310043668121,
+    "load_s": 0.684171333006816,
+    "all_containment_queries_s": 0.008699083991814405
+   },
+   "ret": {
+    "precision": 99.69576517476375,
+    "recall": 99.68921792462356,
+    "missed_parts": 38,
+    "wrong_parts": 38,
+    "min_recall": 98.23008849557522,
+    "load_s": 0.40682495801593177,
+    "all_containment_queries_s": 0.01890112500404939
+   }
+  },
+  "RX_s2123": {
+   "link_s": 5.390617541008396,
+   "fs": {
+    "precision": 99.85176323835069,
+    "recall": 96.33619196664938,
+    "missed_parts": 436,
+    "wrong_parts": 18,
+    "min_recall": 92.95154185022027,
+    "load_s": 1.005769915995188,
+    "all_containment_queries_s": 0.008188540989067405
+   },
+   "ret": {
+    "precision": 99.69307039233841,
+    "recall": 99.66681692425438,
+    "missed_parts": 38,
+    "wrong_parts": 38,
+    "min_recall": 98.19004524886877,
+    "load_s": 0.5578873330086935,
+    "all_containment_queries_s": 0.010060874978080392
+   }
+  }
+ }
+}

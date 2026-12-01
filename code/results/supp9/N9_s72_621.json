@@ -1,0 +1,58 @@
+{
+ "part": "N9",
+ "line": "s72",
+ "streams": [
+  {
+   "seed": 621,
+   "alarms": [],
+   "attributions": []
+  },
+  {
+   "seed": 622,
+   "alarms": [],
+   "attributions": []
+  },
+  {
+   "seed": 623,
+   "alarms": [],
+   "attributions": []
+  },
+  {
+   "seed": 624,
+   "alarms": [],
+   "attributions": []
+  },
+  {
+   "seed": 625,
+   "alarms": [],
+   "attributions": []
+  },
+  {
+   "seed": 626,
+   "alarms": [],
+   "attributions": []
+  },
+  {
+   "seed": 627,
+   "alarms": [],
+   "attributions": []
+  },
+  {
+   "seed": 628,
+   "alarms": [],
+   "attributions": []
+  },
+  {
+   "seed": 629,
+   "alarms": [],
+   "attributions": []
+  },
+  {
+   "seed": 630,
+   "alarms": [],
+   "attributions": []
+  }
+ ],
+ "task": "N9_s72_621",
+ "wall_s": 168.6443304999848
+}
