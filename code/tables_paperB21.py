@@ -74,7 +74,7 @@ for grp, lab in (("spin|lines", "Spinning lines (4 lines $\\times$ 3 seeds)"), (
         v = N[k]
         rows.append(r"%s & %.1f & %.1f & %.1f & %.2f & %.2f & %.2f \\" % (CN[c], v["fs"]["f1"], v["mono"]["f1"], v["ret"]["f1"], 100 * v["fs"]["part_acc"], 100 * v["mono"]["part_acc"], 100 * v["ret"]["part_acc"]))
 A = S12["A"]
-note = "Lot-fault tracing (known onset, 25 faults) on the released line under rework, conflicts and interleaving: top-1 accuracy of the signature (isotropic) factor %.0f\\%% (%.0f\\%%) with the true genealogy, %.0f\\%% (%.0f\\%%) with the decoder's part-level links (%.1f\\%% of parts correct) and %.0f\\%% (%.0f\\%%) with Fellegi--Sunter links (%.1f\\%%)." % (
+note = "Lot-fault tracing (known onset, 25 faults) on the released line under rework, conflicts and interleaving: top-1 accuracy of the signature (isotropic) factor %.0f\\%% (%.0f\\%%) with the true genealogy, %.0f\\%% (%.0f\\%%) with the decoder's part-level links (%.1f\\%% of parts correct on the released line) and %.0f\\%% (%.0f\\%%) with Fellegi--Sunter links (%.1f\\%%)." % (
     A["true"]["top1"]["Signature factor"], A["true"]["top1"]["Twin-residual BF (isotropic)"], A["ret"]["top1"]["Signature factor"], A["ret"]["top1"]["Twin-residual BF (isotropic)"], 100 * A["ret"]["part_accuracy"],
     A["fs"]["top1"]["Signature factor"], A["fs"]["top1"]["Twin-residual BF (isotropic)"], 100 * A["fs"]["part_accuracy"])
 (OUT / "tab_amb.tex").write_text(r"""\begin{table}[!htbp]
